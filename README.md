@@ -7,8 +7,9 @@ Marketplace truth as of 1 Sep 2026. Prices are listing prices only — no remix 
 ## Layout
 
 ```
-templates/     Live templates, plus the Drift Plane pack
+templates/     Live templates, plus the Drift Plane pack and briefs for planned ones
 components/    Live Marketplace components
+research/      Market research behind template decisions
 ```
 
 ## Live templates

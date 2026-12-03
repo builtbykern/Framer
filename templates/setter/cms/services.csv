@@ -1,0 +1,9 @@
+Title,Slug,Category,Summary,Duration,From price,Price unit,Order
+Half day,half-day,Day,"Five hours with a play group matched by size and temperament, a rest after lunch and a short walk.","Up to 5 hours",34,per day,1
+Full day,full-day,Day,"Drop off from 7.30, collect by 6.30. Two play sessions, a midday rest and a walk in the back field.","Up to 11 hours",52,per day,2
+Ten-day pass,ten-day-pass,Day,"Ten full days to use within three months. Works out cheaper than paying each morning.","Valid 3 months",460,per pass,3
+Bath and brush,bath-and-brush,Care,"Warm bath, blow dry, brush out, ears and nails. Most dogs go home the same afternoon.","About 90 minutes",58,per visit,4
+Full groom,full-groom,Care,"Everything in a bath and brush, plus a breed or pet trim by the same groomer each visit.","2 to 3 hours",86,per visit,5
+Settling visit,settling-visit,Extra,"A free first morning. We meet your dog, check how they mix and agree a routine before any stay.","3 hours",0,free,6
+Door-to-door,door-to-door,Extra,"Collection and drop-off within ten miles, in a ventilated van with one dog to a crate.","By arrangement",18,per journey,7
+One-to-one training,one-to-one-training,Extra,"A forty-minute session during a day or stay, with notes for you to carry on at home.","40 minutes",45,per session,8

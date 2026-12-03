@@ -1,0 +1,16 @@
+Service,Dog size,Price,Unit,Note,Order
+Half day,Any,34,per day,,1
+Full day,Any,52,per day,,2
+Ten-day pass,Any,460,per pass,Valid for three months,3
+The Loft,Up to 15 kg,78,per night,,4
+The Loft,Over 15 kg,86,per night,,5
+The Garden Room,Up to 15 kg,94,per night,,6
+The Garden Room,Over 15 kg,104,per night,,7
+The Pair,Two dogs,132,per night,Dogs from the same household,8
+The House Suite,Any,148,per night,,9
+Bath and brush,Up to 15 kg,58,per visit,,10
+Bath and brush,Over 15 kg,72,per visit,,11
+Full groom,Up to 15 kg,86,per visit,,12
+Full groom,Over 15 kg,108,per visit,,13
+Door-to-door,Any,18,per journey,Within ten miles,14
+One-to-one training,Any,45,per session,,15
