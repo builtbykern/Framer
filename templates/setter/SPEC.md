@@ -86,6 +86,18 @@ Framer has no native accounts, payments or bookings. The listing must not promis
 - Motion: slow, few, purposeful. Respect reduced-motion.
 - Photography: dogs in calm natural light, at rest and at play, plus rooms, grounds and hands-on care. One consistent grade. Roughly 30 images. Source from Lummi or generate; no Unsplash. Dog anatomy must hold up at full size — reject anything uncanny.
 
+### References
+
+Chosen by the studio on 4 Dec 2026. The sites could not be opened from the research environment, so the middle column is what the Awwwards listing says and the last column is still to be confirmed against the live sites.
+
+| Reference | Recognition | What the listing says | What to take (to confirm) |
+|---|---|---|---|
+| [Don't Board Me](https://www.awwwards.com/sites/dont-board-me) | Site of the Year, Users' Choice 2024 | Pet care service that matches owners with carers. Praised for art direction and copywriting on a practical site | A voice in the copy; a service site that still has character |
+| [VOLDOG FOOD](https://www.awwwards.com/sites/voldog-food) | Honorable Mention, 5 Jun 2026 | Playful, motion-driven pet nutrition store with custom interactions | Signature interactions and motion |
+| [Kindred Pet Care](https://www.awwwards.com/sites/kindred-pet-care) | Honorable Mention, 26 Apr 2024 | Veterinary clinic: preventive care, diagnostics, surgery, dental | How services and trust content are structured |
+
+**Open question.** Two of the three are described as playful and motion-led, while this spec positions Setter as "the quiet one". Decide before building: keep the calm typographic base and borrow voice and a few signature interactions, or move the whole direction toward playful. The Marketplace gap found in the research is on the calm side; every direct competitor except Hollowell is already bold and playful.
+
 ## 8. Agent skills
 
 Reuse the studio pack from the "Templates" project: `design-system`, `replace-logo`, `theme-switch`, `motion`, `remove-ai-writing`, `page-metadata`, `seo-check`, `accessibility-check`, `create-llms.txt`, `launch-checklist`.
