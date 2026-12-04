@@ -1,0 +1,14 @@
+{
+  "name": "setter-brand-board",
+  "private": true,
+  "description": "Builds templates/setter/brand/board.html",
+  "scripts": {
+    "build": "node build_board.js ../board.html"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/instrument-sans": "^5.3.0",
+    "@fontsource-variable/newsreader": "^5.3.0",
+    "@fontsource/young-serif": "^5.3.0"
+  }
+}

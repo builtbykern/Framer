@@ -2,7 +2,7 @@
 
 Canon for the look, the voice and the motion. If the canvas and this file disagree, this file wins.
 
-**Status: proposal.** It becomes final when the studio approves the brand board. Open choices are listed in section 11.
+**Status: proposal.** Brand board v1 (4 Dec 2026) is in [`brand/board.html`](brand/board.html), with an image copy in [`brand/board.jpg`](brand/board.jpg). This file becomes final when the studio approves the board. Open choices are listed in section 11.
 
 Built from the references in [`REFERENCES.md`](REFERENCES.md). Structure and content are in [`SPEC.md`](SPEC.md).
 
@@ -76,8 +76,8 @@ Not used: Fraunces, Lilita One, Bayon, any script or handwriting face.
 
 | Style | Family, weight | 1440 | 768 | 390 | Line | Tracking | Notes |
 |---|---|---|---|---|---|---|---|
-| Display XL | Bricolage 800 | 176 | 116 | 68 | 0.86 | -0.035em | Hero only. Lowercase |
-| Display L | Bricolage 800 | 104 | 72 | 46 | 0.90 | -0.03em | One statement per page |
+| Display XL | Bricolage 800, width 75 | 176 | 116 | 68 | 0.86 | -0.012em | Hero only. Lowercase |
+| Display L | Bricolage 800, width 75 | 104 | 72 | 46 | 0.90 | -0.012em | One statement per page |
 | Heading | Bricolage 700 | 52 | 42 | 32 | 1.0 | -0.02em | Section titles |
 | Subheading | Bricolage 700 | 28 | 25 | 22 | 1.1 | -0.01em | Card titles |
 | Number | Bricolage 700 | 44 | 38 | 32 | 1.0 | -0.02em | Prices and times |
@@ -87,6 +87,8 @@ Not used: Fraunces, Lilita One, Bayon, any script or handwriting face.
 | Note | Newsreader Italic 400 | 26 | 24 | 21 | 1.3 | 0 | Notes and quotes |
 
 One H1 per page. No centred body text. No exclamation marks in any heading.
+
+Checked on the board: at the narrow width, tracking tighter than -0.012em makes the letters collide. If the studio chooses the normal width instead (section 11), display tracking becomes -0.035em.
 
 ## 5. Shape, space, layout
 
@@ -131,7 +133,7 @@ Three layers, always in this order from back to front.
 
 **3. The ball.** Flat `Accent` circle with a drawn seam. One per screen at most.
 
-**Spot drawings.** Eight small line drawings replace icons, one per service: bowl, lead, bed, van, brush, vaccination card, latch, note. Same pen, `Text Primary`.
+**Spot drawings.** Eight small line drawings replace icons, one per service: bowl, lead, bed, van, brush, vaccination card, latch, note. Same pen, `Text Primary`. A first test set is on the board: bowl, lead, van, brush and note work as a direction; the vaccination card and the latch do not read and need redrawing.
 
 Rules:
 
@@ -185,7 +187,7 @@ Not used: entry screens, cursor trails, Lottie, parallax on photographs, page-wi
 
 | Component | Notes |
 |---|---|
-| Hero card | Variants Day and Night. Holds the cut-out dog, Display XL behind its ears, the lead, the ball |
+| Hero card | Variants Day and Night. Day: the dog sits flush to the right and bottom edges, about 640px high at 1440, looking down at the ball; the lead leaves its collar, loops once and runs off the bottom edge. Night: the dog is asleep on the floor of the card and the ball sits high beside the headline, like a moon. The switch stays top right in both |
 | Pill button | Primary (ball fill, green label, ball dot), secondary (1px green outline), on-lawn (ball fill) |
 | Switch | Two-sided pill; active side is a ball-coloured circle |
 | Note card | Linen card, slight rotation, Newsreader Italic, signed with a carer's first name |
@@ -204,7 +206,7 @@ Not used: entry screens, cursor trails, Lottie, parallax on photographs, page-wi
 
 ## 11. Open choices for the board
 
-1. **The dog:** photographed and cut out (recommended) or fully drawn.
-2. **Default hero state** and Marketplace thumbnail: Day (linen) or Night (lawn).
-3. **Wordmark:** ball as full stop, or the two t's joined by a stroke that runs off as a lead.
-4. **Display width:** narrow or normal Bricolage at hero size.
+1. **The dog:** photographed and cut out (recommended) or fully drawn. A buyer can swap a cut-out for their own dog; a drawn dog they cannot.
+2. **Default hero state** and Marketplace thumbnail: Day (linen, recommended) or Night (lawn). In the Marketplace results for "dog daycare" on 4 Dec 2026, Hollowell and one more template already lead with a dark green photo; nothing there looks like the Day card.
+3. **Wordmark:** ball as full stop (recommended), or the two t's joined by a stroke that runs off as a lead.
+4. **Display width:** narrow (recommended) or normal Bricolage at hero size.
