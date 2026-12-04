@@ -1,10 +1,10 @@
-Time,Title,Line,Mode,Order
-7.30,Doors open,"Drop-off until nine. Leads on a hook, breakfast for the dogs who stayed the night.",Day,1
-9.00,First field,"Play groups go out by size and energy. Eight dogs, two carers.",Day,2
-11.00,Quiet hour,"Water, shade and a lie-down. Nobody is asked to be sociable.",Day,3
-12.30,Lunch and rest,"Meals in separate rooms, then an hour with the blinds half down.",Day,4
-14.30,Second field,"Scent work, the long walk or the paddling pool, depending on the weather and the dog.",Day,5
-16.30,Brush and check,"Paws, ears and coat looked over. Anything we notice goes in the note.",Day,6
-18.30,Home time,"Daycare dogs collected by half past six. Supper for the ones who are staying.",Day,7
-19.30,The note,"A photo and a few honest lines, sent to you before eight.",Night,8
-21.00,Lights out,"Last trip to the garden, then bed. A carer sleeps down the hall.",Night,9
+Time,Title,Line,Mode,Drawing,Order
+7.30,Doors open,"Drop-off until nine. Leads on a hook, breakfast for the dogs who stayed the night.",Day,lead,1
+9.00,First field,"Play groups go out by size and energy. Eight dogs, two carers.",Day,latch,2
+11.00,Quiet hour,"Water, shade and a lie-down. Nobody is asked to be sociable.",Day,,3
+12.30,Lunch and rest,"Meals in separate rooms, then an hour with the blinds half down.",Day,bowl,4
+14.30,Second field,"Scent work, the long walk or the paddling pool, depending on the weather and the dog.",Day,,5
+16.30,Brush and check,"Paws, ears and coat looked over. Anything we notice goes in the note.",Day,brush,6
+18.30,Home time,Daycare dogs collected by half past six. Supper for the ones who are staying.,Day,van,7
+19.30,The note,"A photo and a few honest lines, sent to you before eight.",Night,note,8
+21.00,Lights out,"Last trip to the garden, then bed. A carer sleeps down the hall.",Night,bed,9

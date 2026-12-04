@@ -19,7 +19,7 @@ Both need to answer the same question for a nervous dog owner: *what will my dog
 
 ## 3. Positioning
 
-**Calm page, one line of mischief.** The layout is ordered and quiet; the character sits in three places only: a big dog with a hand-drawn lead, a dry voice, and three interactions. Full canon in [`BRAND.md`](BRAND.md).
+**Calm page, mischief with a system.** The layout is ordered and quiet; the character sits in a big dog with a hand-drawn lead, a dry voice, a ball you can throw on every page, and a set of objects from the house (dog tags, a till receipt, the evening notes, photo prints, stickers) that replace the sections every template has. Full canon in [`BRAND.md`](BRAND.md). A working prototype of every page is in [`prototype/`](prototype/); what it takes to build it in Framer is in [`INTEGRATION.md`](INTEGRATION.md).
 
 Every competitor either shouts in colour and type (marigold and plum, bubble letters, paw icons), stops at one page, or goes warm-editorial with a serif. Setter does none of the three.
 
@@ -39,25 +39,27 @@ Do not compete on page count alone: GOOD DOG gives away 20. Compete on tone, tru
 
 | Page | Purpose | Notes |
 |---|---|---|
-| Home | Promise, how it works in three steps, the day in brief, stays, rates teaser, a quote, booking prompt | Hero card with the Day / Night switch, a cut-out dog and the ball. No carousel |
-| Stays | Overnight boarding: room types, what a stay includes | CMS list → Stay detail |
-| Stay detail (CMS) | One room type: size, rate, what is included, gallery | |
-| Daycare | Half and full days, play groups by size and temperament, passes | |
-| Services | Grooming, training, transport, extras | CMS list → Service detail |
-| Service detail (CMS) | One service: who it is for, duration, price | |
-| A day here | Hour-by-hour routine | The trust page. Hour cards that pile up on scroll, from the Day collection |
-| Rates | Every price in one table, by service and dog size | CMS-driven table |
-| Before you book | Vaccinations, temperament assessment, what to bring, cancellation policy | Competitors bury or skip this |
-| Team | The people who look after the dogs | CMS list, no detail page needed |
-| Journal | Articles | CMS list → Article detail |
+| Home | Promise, today's dogs, the house in three numbers, how it works in three steps, the day in brief, rooms, services and rates, the evening note, a quote, the team | Hero card with the Day / Night switch, a cut-out dog and the ball. Roll call, dog tags, three steps on a lead, a hand of hour cards, rooms with key tags, a receipt, the note pile, prints. No carousel |
+| Stays | Overnight boarding: room types, what a stay includes | Lawn header with the sleeping dog. CMS list → Stay detail |
+| Stay detail (CMS) | One room type: size, rate, what is included, gallery, other rooms | Print with key tag in the header; ticks; a receipt for the room's rates |
+| Daycare | Half and full days, play groups by size, energy and manners, the day in brief, requirements | Dog tags with the three words; a hand of hour cards |
+| Services | Grooming, training, transport, extras, grouped | CMS list → Service detail |
+| Service detail (CMS) | One service: who it is for, duration, price, other services | Price sticker in the header; a receipt for the service's rates |
+| A day here | Hour-by-hour routine, then the note that comes home | The trust page. Header split day over night; hour cards that pile up on scroll, from the Day collection; the note pile |
+| Rates | Every price on one page, by group and dog size | One long receipt built from the Rates collection, with "good to know" beside it |
+| Before you book | Vaccinations, settling visit, what to bring, cancellation, first questions | Four sheets under clips, with ticks. Competitors bury or skip this |
+| Team | The people who look after the dogs | Photo prints with a "known for" caption. CMS list, no detail page |
+| Journal | Articles | CMS list → Article detail. Covers are spot drawings on a yellow disc, not photos |
 | Article (CMS) | | |
-| Visit | Address, hours, tours, map link | Text and link, no embedded map dependency |
-| Book | Booking request form | Native Framer Form |
-| FAQ | Grouped questions | CMS |
+| Visit | Address, hours, tours, how to find the gate | Lawn header with the tour times on a sticker; three steps on a lead; text and link, no embedded map |
+| Book | Booking request form | Native Framer Form. The dog reads over the top of it |
+| FAQ | Grouped questions | CMS. The ball is the dot of the question mark |
 | Privacy, Terms | Legal placeholders | |
-| 404 | Custom | |
+| 404 | Custom | A giant 4●4 whose zero is the ball |
 
-Breakpoints: 1440, 768, 390.
+Every page closes with the same yellow booking prompt and the lawn footer.
+
+Breakpoints: Framer's defaults. Desktop 1200 and wider (drawn at 1440), Tablet 810–1199 (drawn at 1024), Phone up to 809 (drawn at 390).
 
 ## 5. CMS collections
 
@@ -66,12 +68,16 @@ Seed files in [`cms/`](cms/).
 | Collection | Fields | Seed |
 |---|---|---|
 | Stays | Title, Slug, Summary, Best for, Size, Night rate, Includes, Image, Gallery, Order | `stays.csv` |
-| Services | Title, Slug, Category (Day / Care / Extra), Summary, Duration, From price, Price unit, Image, Order | `services.csv` |
-| Rates | Service, Dog size, Price, Unit, Note, Order | `rates.csv` |
-| Team | Name, Slug, Role, Bio, Qualification, Portrait, Order | `team.csv` |
-| Journal | Title, Slug, Date, Category, Excerpt, Body, Cover | `journal.csv` |
+| Services | Title, Slug, Category (Day / Care / Extra), Summary, Best for, Duration, From price, Price unit, Drawing, Order | `services.csv` |
+| Rates | Service, Group (Daycare / Stays / Grooming / Extras / First morning), Dog size, Price, Unit, Note, Order | `rates.csv` |
+| Team | Name, Slug, Role, Known for, Bio, Qualification, Portrait, Order | `team.csv` |
+| Journal | Title, Slug, Date, Category, Excerpt, Body, Drawing | `journal.csv` |
 | FAQ | Question, Answer, Group, Order | `faqs.csv` |
-| Day | Time, Title, Line, Mode (Day / Night), Order | `day.csv` |
+| Day | Time, Title, Line, Mode (Day / Night), Drawing, Order | `day.csv` |
+| Notes | Day, Note, Carer, Order | `notes.csv` |
+| Quotes | Quote, Name, Dog, Order | `quotes.csv` |
+
+Added in the second pass: the Notes and Quotes collections, and the fields Group (Rates), Best for and Drawing (Services), Known for (Team), Drawing (Day, Journal). Image, Gallery and Portrait have no column in the seed files; they are filled in Framer. `Drawing` holds the name of a spot drawing (bowl, lead, bed, van, brush, card, latch, note). How each field is bound, and what Framer cannot do with them, is in [`INTEGRATION.md`](INTEGRATION.md).
 
 Site-wide variables (one place to edit): business name, phone, email, address, opening hours, booking portal URL.
 
@@ -90,7 +96,8 @@ The canon is [`BRAND.md`](BRAND.md): colour styles, text styles by breakpoint, s
 - Paper ground, one deep green for all text, one tennis-ball accent, a rust red only in hand-drawn marks. No pastels, no paw icons.
 - Bricolage Grotesque for display, Instrument Sans for text, Newsreader Italic for the carer's note. Not Fraunces.
 - A photographed dog, cut out on a flat rounded card, with a hand-drawn lead over it. About 20 photographs and eight small line drawings in place of icons.
-- Three signature interactions: a ball you can throw, a Day / Night switch, and "A day here" as a scroll story. Everything else is still. Reduced motion respected.
+- Objects from the house in place of generic sections: dog tags on a line, key tags on room photos, a till receipt for prices, the evening notes in a pile, photo prints, stickers and a rubber stamp.
+- Three signature interactions: a ball you can throw (now on every page), a Day / Night switch, and "A day here" as a scroll story. Besides those, paper that can be moved and tags that swing. Reduced motion respected.
 
 ### References
 
@@ -121,7 +128,7 @@ Ship a design-system page and a short walkthrough video, as the Agent Template c
 ## 9. Listing draft
 
 - **Title:** Setter
-- **Intro:** Dog hotel & daycare. Calm page, one line of mischief
+- **Intro:** Dog hotel & daycare. Calm page, mischief with a system
 - **Main category:** Services. Tag for pet.
 - **Price:** $29
 - **Opening lines:** Setter is a calm template with a character of its own for dog hotels, boarding houses and daycare clubs. It is built around the question every owner asks before they book: what will my dog's day look like?
@@ -131,14 +138,17 @@ Ship a design-system page and a short walkthrough video, as the Agent Template c
 ## 10. Acceptance checks
 
 - [x] Name confirmed free on the Marketplace (searched 4 Dec 2026; nearest is "Seater"). Check again on the day of listing
-- [ ] Brand board approved; `BRAND.md` section 11 closed
-- [ ] Every page in section 4 exists at 1440, 768 and 390
+- [x] Brand board approved; `BRAND.md` section 11 closed (4 Dec 2026)
+- [x] Every page prototyped and checked at 1440, 1024 and 390, with the interactions tested ([`prototype/`](prototype/))
+- [ ] `BRAND.md` section 12 closed: currency and spelling, final art
+- [ ] Every page in section 4 exists in Framer at Desktop, Tablet and Phone
 - [ ] Every collection in section 5 is bound; no hard-coded prices outside Rates
 - [ ] Booking form submits and shows a success state; portal URL switch works on every Book button
 - [ ] No lorem ipsum, no creator byline or studio links inside the demo
 - [ ] Custom 404, page metadata and social image on every page
 - [ ] Hover and pressed states on every interactive element; visible focus
-- [ ] The ball, the switch and "A day here" work on touch and with reduced motion
+- [ ] The ball, the switch, "A day here" and the note pile work on touch and with reduced motion
+- [ ] No section fails the test in `BRAND.md` section 1 ("could this sit in a template for dentists?")
 - [ ] Every drawn layer can be hidden and the section still composes
 - [ ] All skills run on a fresh remix
 - [ ] Listing copy promises no accounts, payments or native bookings
